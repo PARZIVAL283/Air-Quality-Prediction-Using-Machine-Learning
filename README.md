@@ -55,7 +55,7 @@ An end-to-end machine learning project that predicts carbon monoxide (CO) concen
 
 🌐 **Live Demo:** [Air Quality Prediction App](https://air-quality-prediction-using-machine-learning-dqn6exjmziwwd4ch.streamlit.app/)
 
-💻 **Source Code:** [View GitHub Repositories]([https://github.com/PARZIVAL283?tab=repositories](https://github.com/PARZIVAL283/Air-Quality-Prediction-Using-Machine-Learning)
+💻 **Source Code:** [View GitHub Repositories](https://github.com/PARZIVAL283/Air-Quality-Prediction-Using-Machine-Learning)
 
 ---
 
