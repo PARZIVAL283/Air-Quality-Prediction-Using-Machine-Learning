@@ -1,7 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:173B4D,100:167D8D&height=190&section=header&text=Sourodip%20Das%20Gupta&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%26%20Engineering%20%7C%20AI%20%26%20Machine%20Learning&descAlignY=60&descSize=15" width="100%" alt="Profile banner"/>
+<p align="center">
+  <img src="./assets/profile-banner.png"
+       width="100%"
+       alt="Sourodip Das Gupta - AI/ML Engineer"/>
+</p>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=36BCF7&center=true&vCenter=true&width=720&lines=Aspiring+AI%2FML+Engineer;Building+Practical+Machine+Learning+Solutions;Exploring+NLP%2C+RAG+%26+LLM+Applications" alt="Typing animation"/>
