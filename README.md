@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="./assets/profile-banner.png"
+    src="PARZIVAL283/assets/profile-banner.png"
     width="100%"
     alt="Sourodip Das Gupta - AI/ML Engineer"
   />
