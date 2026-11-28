@@ -53,7 +53,7 @@ An end-to-end machine learning project that predicts carbon monoxide (CO) concen
 
 **Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit.
 
-🌐 **Live Demo:** [Air Quality Prediction App](https://air-quality-prediction-using-machine-learning-4ys2trgplrgqnhc6.streamlit.app/)
+🌐 **Live Demo:** [Air Quality Prediction App](https://air-quality-prediction-using-machine-learning-dqn6exjmziwwd4ch.streamlit.app/)
 
 💻 **Source Code:** [View GitHub Repositories](https://github.com/PARZIVAL283?tab=repositories)
 
