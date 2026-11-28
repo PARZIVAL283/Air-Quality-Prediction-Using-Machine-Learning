@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://air-quality-prediction-using-machine-learning-4ys2trgplrgqnhc6.streamlit.app/">
+  <a href="https://air-quality-prediction-using-machine-learning-dqn6exjmziwwd4ch.streamlit.app/">
     <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Application-00C853?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/>
   </a>
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
