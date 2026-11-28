@@ -1,161 +1,182 @@
 
-<!-- ================= HEADER BANNER ================= -->
+<!-- ================= PROFILE BANNER ================= -->
 
 <p align="center">
-  <img
-    src="./assets/profile-banner.png"
-    width="100%"
-    alt="Sourodip Das Gupta - AI/ML Engineer"
-  />
+  <img src="./assets/profile-banner.png"
+       width="100%"
+       alt="Sourodip Das Gupta - Air Quality Prediction"/>
 </p>
 
-<h1 align="center">Hi, I'm Sourodip Das Gupta 👋</h1>
+<h1 align="center">Air Quality Prediction Using Machine Learning</h1>
 
 <h3 align="center">
-  Computer Science & Engineering Student | Aspiring AI/ML Engineer
+  An End-to-End Machine Learning Project for Air Quality Prediction
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Exploring+Machine+Learning;Interested+in+NLP+and+Generative+AI;Turning+Ideas+Into+Projects" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Predicting+Air+Quality+with+Machine+Learning;Data+Science+%7C+Regression+%7C+Streamlit;From+Raw+Data+to+Interactive+Predictions" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/PARZIVAL283">
-    <img src="https://komarev.com/ghpvc/?username=PARZIVAL283&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <a href="https://air-quality-prediction-using-machine-learning-4ys2trgplrgqnhc6.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Application-00C853?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/>
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Machine-Learning-orange?style=for-the-badge" alt="Machine Learning"/>
+</p>
+
+---
+
+## 🌍 Project Overview
+
+Air pollution is a major environmental concern that affects public health and quality of life.
+
+This project uses Machine Learning regression techniques to predict **Carbon Monoxide (CO) concentration** using environmental sensor measurements and meteorological data.
+
+The project covers the complete machine learning workflow, starting from data preprocessing and exploratory data analysis to model development, evaluation, and interactive deployment using Streamlit.
+
+### 🎯 Project Objectives
+
+- Analyze environmental and air quality data.
+- Perform data cleaning and preprocessing.
+- Engineer meaningful features for prediction.
+- Train and compare multiple regression models.
+- Optimize model performance using hyperparameter tuning.
+- Deploy an interactive prediction application.
+
+---
+
+## 📊 Model Performance
+
+After evaluating multiple regression algorithms, the Tuned Random Forest model achieved the best performance.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Best%20Model-Tuned%20Random%20Forest-2E86C1?style=for-the-badge" alt="Best Model"/>
+  <img src="https://img.shields.io/badge/R²%20Score-87.13%25-success?style=for-the-badge" alt="R2 Score"/>
+</p>
+
+| Model | MAE | MSE | RMSE | R² |
+|---|---:|---:|---:|---:|
+| Dummy Regressor | 1.0677 | 1.7416 | 1.3197 | -0.0299 |
+| Linear Regression | 0.6254 | 0.5493 | 0.7411 | 0.6752 |
+| Random Forest | 0.3292 | 0.2393 | 0.4892 | 0.8585 |
+| **Tuned Random Forest** | **0.3149** | **0.2177** | **0.4666** | **0.8713** |
+
+### Best Model Highlights
+
+- MAE: 0.3149
+- MSE: 0.2177
+- RMSE: 0.4666
+- R² Score: 0.8713
+
+The model achieved an R² score of approximately 87.13% on the held-out chronological test set.
+
+---
+
+## ⚙️ Project Workflow
+
+1. Dataset Collection
+2. Data Understanding and Exploration
+3. Data Cleaning and Missing Value Handling
+4. Exploratory Data Analysis (EDA)
+5. Feature Engineering
+6. Train-Test Split
+7. Model Development
+8. Hyperparameter Optimization
+9. Model Evaluation
+10. Streamlit Deployment
+
+---
+
+## 🧠 Machine Learning Models
+
+The following regression models were implemented and compared:
+
+- Dummy Regressor — Baseline model
+- Linear Regression
+- Random Forest Regressor
+- Tuned Random Forest Regressor
+
+**Hyperparameter Optimization:** RandomizedSearchCV with 5-fold cross-validation and 25 candidate configurations.
+
+---
+
+## 🖥️ Interactive Web Application
+
+The trained model is integrated into a Streamlit application.
+
+### Application Features
+
+| Feature | Description |
+|---|---|
+| Dashboard | Explore project and air quality information |
+| Manual Prediction | Enter feature values to predict CO concentration |
+| Batch Prediction | Generate predictions from uploaded data |
+| Live Air Quality | Explore live air quality information |
+| Model Insights | Understand model performance |
+| Live CSV Analysis | Analyze uploaded air quality data |
+
+<p align="center">
+  <a href="https://air-quality-prediction-using-machine-learning-4ys2trgplrgqnhc6.streamlit.app/">
+    <img src="https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Streamlit Application"/>
   </a>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-### 1. Air Quality Prediction Using Machine Learning
-
-An end-to-end machine learning project that predicts carbon monoxide (CO) concentration using environmental sensor measurements and meteorological features.
-
-**Key Features**
-- Data preprocessing and exploratory data analysis.
-- Missing-value handling and feature engineering.
-- Cyclical time-based feature extraction.
-- Comparison of multiple regression models.
-- Hyperparameter tuning using RandomizedSearchCV.
-- Interactive Streamlit application.
-- Manual prediction, batch prediction, and model insights.
-
-**Best Model: Tuned Random Forest**
-
-| Evaluation Metric | Result |
-|---|---:|
-| MAE | 0.3149 |
-| MSE | 0.2177 |
-| RMSE | 0.4666 |
-| R² Score | 0.8713 |
-
-**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit.
-
-🌐 **Live Demo:** [Air Quality Prediction App](https://air-quality-prediction-using-machine-learning-dqn6exjmziwwd4ch.streamlit.app/)
-
-💻 **Source Code:** [View GitHub Repositories](https://github.com/PARZIVAL283/Air-Quality-Prediction-Using-Machine-Learning)
-
----
-
-### 2. AidMate — AI-Powered Assistant
-
-An AI-powered assistant built with Python and Streamlit, integrating the Groq API to provide an interactive AI experience.
-
-**Key Features**
-- LLM-powered conversational interface.
-- API integration with Groq.
-- Interactive Streamlit application.
-- Python-based application development.
-
-**Tech Stack:** Python, Groq API, Streamlit.
-
-🌐 **Live Demo:** [Launch AidMate](https://aidmate-n5flqvu6h5a2s3yanuoumj.streamlit.app/)
-
-💻 **Source Code:** [View GitHub Repositories](https://github.com/PARZIVAL283?tab=repositories)
-
----
-
-### 3. Research — Multimodal Incongruency Detection
-
-**Research Title:** Improving Short-Form Video Virality Prediction Through Multimodal Incongruency Detection.
-
-Currently working on an undergraduate thesis focused on improving short-form video virality prediction by incorporating multimodal incongruency detection.
-
-**Research Focus**
-- Developing an Incongruency Detector.
-- Exploring Vision Transformer (ViT) models.
-- Integrating incongruency information into virality prediction.
-- Comparing baseline and enhanced prediction pipelines.
-- Evaluating performance using regression metrics.
-
-**Research Areas:** Machine Learning, Computer Vision, Multimodal Learning, Deep Learning.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
+### Programming Language
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL"/>
+  <img src="https://skillicons.dev/icons?i=python" alt="Python"/>
 </p>
 
-### Machine Learning & Data Science
+### Data Science & Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
 </p>
 
-### AI & Application Development
+### Web Application
 
 <p>
-  <img src="https://skillicons.dev/icons?i=streamlit,fastapi" alt="Streamlit and FastAPI"/>
-  <img src="https://img.shields.io/badge/Groq_API-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </p>
 
-### Tools & Platforms
+### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,googlecolab" alt="Git, GitHub, VS Code and Google Colab"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/>
 </p>
 
 ---
 
-## 📚 Currently Learning
+## 📂 Dataset
 
-- Machine Learning and Model Evaluation
-- API Integration
-- Natural Language Processing (NLP)
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models (LLMs)
-- AI Application Development
+**Dataset:** UCI Air Quality Dataset
 
----
+The dataset contains hourly air quality measurements from an array of metal oxide chemical sensors, alongside meteorological information.
 
-## 📊 GitHub Statistics
+The project uses environmental sensor measurements and weather-related features to predict CO concentration.
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PARZIVAL283&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PARZIVAL283&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+Dataset source:
 
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=PARZIVAL283&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+[UCI Machine Learning Repository — Air Quality Dataset](https://archive.ics.uci.edu/dataset/360/air+quality)
 
 ---
 
-## 🏆 GitHub Achievements
+## 👨‍💻 About the Developer
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PARZIVAL283&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
-</p>
+**Sourodip Das Gupta**
+
+Computer Science and Engineering Student | Aspiring AI/ML Engineer
+
+Interested in Machine Learning, Data Science, and developing practical AI-powered applications.
 
 ---
 
@@ -174,8 +195,7 @@ Currently working on an undergraduate thesis focused on improving short-form vid
 </p>
 
 <p align="center">
-  <b>Sourodip Das Gupta</b><br/>
-  Aspiring AI/ML Engineer | Building, Learning & Innovating
+  <i>Building practical solutions through data and machine learning.</i>
 </p>
 
 <p align="center">
